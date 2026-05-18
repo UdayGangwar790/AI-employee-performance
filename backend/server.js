@@ -8,7 +8,11 @@ connectDB();
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: 'https://ai-employee-performance-frontend.onrender.com',
+  credentials: true
+}));
+
 app.use(express.json());
 
 // Root Route
